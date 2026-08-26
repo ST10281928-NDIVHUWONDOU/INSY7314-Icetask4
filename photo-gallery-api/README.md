@@ -165,21 +165,3 @@ since a brand-new signup is never an admin by default (see "Creating the first
 admin" above). Promote your test admin account once, then re-run the
 collection for full `200` coverage on the admin routes.
 
-## Submitting this assignment
-
-1. Create a new repository on GitHub.
-2. Push this project to it:
-
-   ```bash
-   git init
-   git add .
-   git commit -m "Initial commit: Photo Gallery API"
-   git branch -M main
-   git remote add origin https://github.com/<your-username>/<your-repo>.git
-   git push -u origin main
-   ```
-
-3. Make sure `postman/` (with the exported collection and environment) is
-   committed — it already is in this project.
-4. Double-check `.env` is **not** committed (it's covered by `.gitignore`).
-5. Submit the repository link.
